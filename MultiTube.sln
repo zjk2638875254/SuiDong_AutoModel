@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MultiTube", "MultiTube.csproj", "{BDF47928-ED46-4F0A-A2BB-63B781774E29}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BDF47928-ED46-4F0A-A2BB-63B781774E29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDF47928-ED46-4F0A-A2BB-63B781774E29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDF47928-ED46-4F0A-A2BB-63B781774E29}.Debug|x64.ActiveCfg = Debug|x64
+		{BDF47928-ED46-4F0A-A2BB-63B781774E29}.Debug|x64.Build.0 = Debug|x64
+		{BDF47928-ED46-4F0A-A2BB-63B781774E29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDF47928-ED46-4F0A-A2BB-63B781774E29}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BDF47928-ED46-4F0A-A2BB-63B781774E29}.Release|x64.ActiveCfg = Release|x64
+		{BDF47928-ED46-4F0A-A2BB-63B781774E29}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4E562CD9-3040-4D0D-9BBA-70D7BFA2961D}
+	EndGlobalSection
+EndGlobal

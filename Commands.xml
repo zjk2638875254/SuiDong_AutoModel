@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<KeyinTree xmlns="http://www.bentley.com/schemas/1.0/MicroStation/AddIn/KeyinTree.xsd">
+
+    <RootKeyinTable ID="root">
+        <Keyword SubtableRef="Commands" CommandWord="Output">
+            <Options Required="true" />
+        </Keyword>
+    </RootKeyinTable>
+
+    <SubKeyinTables>
+        <KeyinTable ID="Commands">            
+            <Keyword SubtableRef="FromCmd" CommandWord="Words">
+                <Options Required="true" />
+            </Keyword>
+        </KeyinTable>
+
+        <KeyinTable ID="FromCmd">
+          <Keyword CommandWord="Success" />
+          <Keyword CommandWord="AddShape" />
+          <Keyword CommandWord="SetShape" />
+        </KeyinTable>
+
+    </SubKeyinTables>
+
+    <KeyinHandlers>
+        <KeyinHandler Keyin="Output Words Success"            Function="MultiTube.Commands.OutputSuccess"/>
+        <KeyinHandler Keyin="Output Words AddShape"            Function="MultiTube.Commands.AddShape"/>
+        <KeyinHandler Keyin="Output Words SetShape"            Function="MultiTube.Commands.SetShape"/>
+    </KeyinHandlers>
+
+</KeyinTree>
+

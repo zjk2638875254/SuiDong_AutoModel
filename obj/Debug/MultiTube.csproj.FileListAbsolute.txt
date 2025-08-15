@@ -1,0 +1,5 @@
+D:\2025工作\BIM插件\MultiTube\obj\Debug\MultiTube.csproj.AssemblyReference.cache
+D:\2025工作\BIM插件\MultiTube\obj\Debug\MultiTube.Form_AddShape.resources
+D:\2025工作\BIM插件\MultiTube\obj\Debug\MultiTube.Form_MakeTube.resources
+D:\2025工作\BIM插件\MultiTube\obj\Debug\MultiTube.csproj.GenerateResource.cache
+D:\2025工作\BIM插件\MultiTube\obj\Debug\MultiTube.csproj.CoreCompileInputs.cache
