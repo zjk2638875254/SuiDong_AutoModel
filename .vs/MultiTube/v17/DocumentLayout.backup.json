@@ -1,37 +1,41 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\",
+  "WorkspaceRootPath": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|d:\\2025\u5DE5\u4F5C\\bim\u63D2\u4EF6\\multitube\\function_base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|solutionrelative:function_base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|d:\\2025\u5DE5\u4F5C\\bim\u63D2\u4EF6\\multitube\\function_shapedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|solutionrelative:function_shapedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\function_makeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|solutionrelative:function_makeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|d:\\2025\u5DE5\u4F5C\\bim\u63D2\u4EF6\\multitube\\form_addshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|solutionrelative:form_addshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|d:\\2025\u5DE5\u4F5C\\bim\u63D2\u4EF6\\multitube\\form_addshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\form_addshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|solutionrelative:form_addshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\form_maketube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\form_addshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|solutionrelative:form_addshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|d:\\2025\u5DE5\u4F5C\\bim\u63D2\u4EF6\\suidong_automodel\\form_addshape.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|solutionrelative:form_addshape.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|d:\\2025\u5DE5\u4F5C\\bim\u63D2\u4EF6\\suidong_automodel\\function_base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|solutionrelative:function_base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\function_shapedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|solutionrelative:function_shapedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\function_makeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|solutionrelative:function_makeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\form_maketube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|solutionrelative:form_maketube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\form_maketube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\form_maketube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|solutionrelative:form_maketube.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|d:\\2025\u5DE5\u4F5C\\bim\u63D2\u4EF6\\multitube\\function_cutsolid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\function_cutsolid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BDF47928-ED46-4F0A-A2BB-63B781774E29}|MultiTube.csproj|solutionrelative:function_cutsolid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -42,58 +46,70 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Function_Base.cs",
-              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Function_Base.cs",
-              "RelativeDocumentMoniker": "Function_Base.cs",
-              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Function_Base.cs",
-              "RelativeToolTip": "Function_Base.cs",
-              "ViewState": "AgIAAEkAAAAAAAAAAIAwwFgAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-15T01:15:39.557Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Function_ShapeData.cs",
-              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Function_ShapeData.cs",
-              "RelativeDocumentMoniker": "Function_ShapeData.cs",
-              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Function_ShapeData.cs",
-              "RelativeToolTip": "Function_ShapeData.cs",
-              "ViewState": "AgIAAF0AAAAAAAAAAADwv2wAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-15T01:13:47.933Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form_AddShape.Designer.cs",
+              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Form_AddShape.Designer.cs",
+              "RelativeDocumentMoniker": "Form_AddShape.Designer.cs",
+              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Form_AddShape.Designer.cs",
+              "RelativeToolTip": "Form_AddShape.Designer.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAzwC0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T00:07:02.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "Function_Base.cs",
+              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Function_Base.cs",
+              "RelativeDocumentMoniker": "Function_Base.cs",
+              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Function_Base.cs",
+              "RelativeToolTip": "Function_Base.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAIwEcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T01:15:39.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Function_ShapeData.cs",
+              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Function_ShapeData.cs",
+              "RelativeDocumentMoniker": "Function_ShapeData.cs",
+              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Function_ShapeData.cs",
+              "RelativeToolTip": "Function_ShapeData.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAADwv2wAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T01:13:47.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Form_AddShape.cs",
-              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Form_AddShape.cs",
+              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Form_AddShape.cs",
               "RelativeDocumentMoniker": "Form_AddShape.cs",
-              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Form_AddShape.cs",
+              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Form_AddShape.cs",
               "RelativeToolTip": "Form_AddShape.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAYwB4AAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAA3wBsAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-15T01:08:41.256Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "Form_AddShape.cs [\u8BBE\u8BA1]",
-              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Form_AddShape.cs",
+              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Form_AddShape.cs",
               "RelativeDocumentMoniker": "Form_AddShape.cs",
-              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Form_AddShape.cs [\u8BBE\u8BA1]",
+              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Form_AddShape.cs [\u8BBE\u8BA1]",
               "RelativeToolTip": "Form_AddShape.cs [\u8BBE\u8BA1]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-15T01:07:10.786Z",
@@ -101,54 +117,50 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "Function_MakeLine.cs",
-              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Function_MakeLine.cs",
+              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Function_MakeLine.cs",
               "RelativeDocumentMoniker": "Function_MakeLine.cs",
-              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Function_MakeLine.cs",
+              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Function_MakeLine.cs",
               "RelativeToolTip": "Function_MakeLine.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAA0wBEAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T01:54:42.688Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-14T01:54:42.688Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "Function_CutSolid.cs",
-              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Function_CutSolid.cs",
+              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Function_CutSolid.cs",
               "RelativeDocumentMoniker": "Function_CutSolid.cs",
-              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Function_CutSolid.cs",
+              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Function_CutSolid.cs",
               "RelativeToolTip": "Function_CutSolid.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAMBCwDgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-13T08:17:02.996Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Form_MakeTube.cs",
-              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Form_MakeTube.cs",
-              "RelativeDocumentMoniker": "Form_MakeTube.cs",
-              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Form_MakeTube.cs",
-              "RelativeToolTip": "Form_MakeTube.cs",
-              "ViewState": "AgIAAFwAAAAAAAAAAAAewEwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T08:14:28.376Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-13T08:17:02.996Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "Form_MakeTube.cs",
+              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Form_MakeTube.cs",
+              "RelativeDocumentMoniker": "Form_MakeTube.cs",
+              "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Form_MakeTube.cs",
+              "RelativeToolTip": "Form_MakeTube.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAewEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T08:14:28.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Form_MakeTube.cs [\u8BBE\u8BA1]",
-              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Form_MakeTube.cs",
+              "DocumentMoniker": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\SuiDong_AutoModel\\Form_MakeTube.cs",
               "RelativeDocumentMoniker": "Form_MakeTube.cs",
               "ToolTip": "D:\\2025\u5DE5\u4F5C\\BIM\u63D2\u4EF6\\MultiTube\\Form_MakeTube.cs [\u8BBE\u8BA1]",
-              "RelativeToolTip": "Form_MakeTube.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\MultiTube\\Form_MakeTube.cs [\u8BBE\u8BA1]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T05:45:49.547Z",
-              "EditorCaption": " [\u8BBE\u8BA1]"
+              "WhenOpened": "2025-08-12T05:45:49.547Z"
             }
           ]
         }
